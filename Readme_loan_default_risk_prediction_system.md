@@ -134,14 +134,11 @@ streamlit run app.py
 
 ## 11. Screenshots of the Application
 
-```markdown
-![Elevated Risk Example]
+Lower Risk Example 
+<img width="1366" height="768" alt="Screenshot (78)" src="https://github.com/user-attachments/assets/345a5492-6e1d-4778-8c55-245bf52311d3" />
+
+Elevated Risk Example
 <img width="1366" height="768" alt="Screenshot (83)" src="https://github.com/user-attachments/assets/650c808e-67c0-4a76-979f-81b6d40a3d85" />
-
-![Lower Risk Example]
-<img width="1366" height="768" alt="Screenshot (78)" src="https://github.com/user-attachments/assets/086f7e1b-289d-4ddc-ae39-93943732e4c3" />
-
-```
 
 ---
 
