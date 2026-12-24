@@ -133,12 +133,14 @@ streamlit run app.py
 ---
 
 ## 11. Screenshots of the Application
-Add screenshots of your deployed Streamlit interface inside an `assets/` folder and link them below:
 
 ```markdown
-![Streamlit Input Form](assets/app_input_form.png)
-![Elevated Risk Example](assets/app_high_risk_example.png)
-![Lower Risk Example](assets/app_low_risk_example.png)
+![Elevated Risk Example]
+<img width="1366" height="768" alt="Screenshot (83)" src="https://github.com/user-attachments/assets/650c808e-67c0-4a76-979f-81b6d40a3d85" />
+
+![Lower Risk Example]
+<img width="1366" height="768" alt="Screenshot (78)" src="https://github.com/user-attachments/assets/086f7e1b-289d-4ddc-ae39-93943732e4c3" />
+
 ```
 
 ---
